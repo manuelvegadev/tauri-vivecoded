@@ -1,0 +1,20 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/schema/mobile-schema.json",
+  "identifier": "mobile",
+  "description": "Mobile capabilities",
+  "platforms": ["android", "iOS"],
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:webview:allow-set-background-color",
+    "barcode-scanner:allow-scan",
+    "barcode-scanner:allow-cancel",
+    "biometric:allow-authenticate",
+    "biometric:allow-status",
+    "sql:allow-load",
+    "sql:allow-execute",
+    "sql:allow-select",
+    "fs:default",
+    "os:default"
+  ]
+}

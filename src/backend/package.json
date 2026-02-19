@@ -1,0 +1,25 @@
+{
+  "name": "tauri-vivecoded-backend",
+  "version": "0.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "dev": "PORT=3001 tsx watch src/server.ts",
+    "bundle": "esbuild src/server.ts --bundle --platform=node --target=node18 --external:better-sqlite3 --outfile=dist/server.js",
+    "build:binary:arm64": "pkg dist/server.js --target node18-macos-arm64 --assets node_modules/better-sqlite3/build/Release/better_sqlite3.node --output ../../src-tauri/binaries/backend-aarch64-apple-darwin",
+    "build:binary:x64": "pkg dist/server.js --target node18-macos-x64 --assets node_modules/better-sqlite3/build/Release/better_sqlite3.node --output ../../src-tauri/binaries/backend-x86_64-apple-darwin"
+  },
+  "dependencies": {
+    "express": "^4",
+    "better-sqlite3": "^11"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7",
+    "@types/express": "^4",
+    "@types/node": "^20",
+    "@yao-pkg/pkg": "^5",
+    "esbuild": "^0.24",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}

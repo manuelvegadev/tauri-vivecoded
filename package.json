@@ -1,0 +1,18 @@
+{
+  "name": "tauri-vivecoded",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "cd src/frontend && npm run dev",
+    "dev:backend": "cd src/backend && npm run dev",
+    "dev:all": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "build:frontend": "cd src/frontend && npm run build",
+    "build:backend": "cd src/backend && npm run bundle",
+    "build:backend:binary:arm64": "cd src/backend && npm run build:binary:arm64",
+    "build:backend:binary:x64": "cd src/backend && npm run build:binary:x64",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "concurrently": "^9"
+  }
+}

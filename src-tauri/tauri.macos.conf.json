@@ -1,0 +1,11 @@
+{
+  "app": {
+    "windows": [
+      {
+        "decorations": true,
+        "titleBarStyle": "Overlay",
+        "trafficLightPosition": { "x": 8, "y": 14 }
+      }
+    ]
+  }
+}
